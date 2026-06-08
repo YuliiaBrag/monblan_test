@@ -1,0 +1,74 @@
+.ui-datepicker 
+    width: 12.56rem
+
+.ui-state-default, .ui-widget-header
+    background: none !important
+    border: none !important
+    text-align: center !important
+
+.ui-state-active
+    background: $color-accent !important
+    color: $color-white !important
+    border-radius: 2px !important
+
+.datepicker-wrapper
+    position: relative
+    // background-color: $color-white
+
+.hasDatepicker 
+    font-size: .8125rem
+    color: #636264
+    position: relative
+    background-color: $color-white
+    padding-block: .375rem
+    padding-inline: .5rem
+    border-radius: .25rem
+    border: 1px solid #dedede 
+    max-width: 10.125rem
+
+.clear-btn
+    position: absolute
+    z-index: 0
+    right: 1.625rem
+    top: 0
+    height: 1.685rem
+    width: 1.625rem
+    display: flex
+    align-items: center
+    justify-content: center
+    border: 1px solid #dedede 
+    background: #ebebeb
+    & > svg
+        width: .875rem
+        height: .875rem
+        transition: transform .4s ease-in-out
+        &:hover
+            transform: scale(1.07)
+
+.calendar-icon
+    position: absolute
+    z-index: 0
+    right: 0
+    top: 0
+    height: 1.7rem
+    width: 1.625rem
+    border-block: 1px solid #dedede 
+    border-right: 1px solid #dedede 
+    display: flex
+    align-items: center
+    justify-content: center
+    border-top-right-radius: .25rem
+    border-bottom-right-radius: .25rem
+    background: #ebebeb
+    cursor: pointer
+    & > svg
+        width: .875rem
+        height: .875rem
+        transition: transform .5s ease-in-out
+        &:hover
+            transform: translateY(1px)
+        
+#date-to
+    margin-left: 1.5rem
+    @media (max-width: $breakpoint-md) 
+        margin-left: 0rem

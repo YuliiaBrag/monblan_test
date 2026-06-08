@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monblanproject</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="sass/style.css">
+</head>
+<body>
+    <div class="decoration"></div>
+    <header class="header">
+        <div class="container container__header">
+            <img class="header-logo__image" src="./img/header/Logo.png" width="138" height="138" alt="Logo" draggable="false">
+            <div class="header__content">
+                <div class="header__main">
+                    <h1 class="header__logo-text">
+                        monblanproject
+                    </h1>
+                    <span class="header-start">
+                        Start on  17-02-2016
+                    </span>
+                </div>
+                <div class="metrics">
+                    <div>
+                        <b>
+                            870
+                        </b>
+                        <span>
+                            posts
+                        </span>
+                    </div>
+                    <div>
+                        <b>
+                            11,787
+                        </b>
+                        <span>
+                            followers
+                        </span>
+                    </div>
+                    <div>
+                        <b>
+                            112
+                        </b>
+                        <span>
+                            following
+                        </span>
+                    </div>
+                </div>
+                <form class="date-filter">
+                    <span class="form__heading">
+                        Date
+                    </span>
+                    
+                    <label for="date-from" class="hidden">
+                        From
+                    </label>
+                    <div class="datepicker-wrapper">
+                        <input type="text" id="date-from" placeholder="from" class="datepicker">
+                        <button type="button" class="clear-btn" aria-label="Clear date 'from'">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                        <button type="button" class="calendar-icon" aria-label="Choose date 'from'">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <label for="date-to" class="hidden">
+                        To
+                    </label>
+                    <div class="datepicker-wrapper">
+                        <input type="text" id="date-to" placeholder="to" class="datepicker">
+                        <button type="button" class="clear-btn" aria-label="Clear date 'to'">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                        <button type="button" class="calendar-icon" aria-label="Choose date 'to'">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </header>
+    <section class="container container__content">
+        <h2 class="hidden">
+            Items
+        </h2>
+        <div class="view-switcher">
+            <div>
+                <button data-view="grid" class="active" aria-label="Grid view">
+                    <svg height="22" width="22" fill="none" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+                        <rect height="6" width="6" fill="currentColor"/>
+                        <rect height="6" width="6" fill="currentColor" x="8"/>
+                        <rect height="6" width="6" fill="currentColor" x="16"/>
+                        <rect height="6" width="6" fill="currentColor" y="8"/>
+                        <rect height="6" width="6" fill="currentColor" y="16"/>
+                        <rect height="6" width="6" fill="currentColor" x="8" y="8"/>
+                        <rect height="6" width="6" fill="currentColor" x="8" y="16"/>
+                        <rect height="6" width="6" fill="currentColor" x="16" y="8"/>
+                        <rect height="6" width="6" fill="currentColor" x="16" y="16"/>
+                    </svg>
+                </button>
+                <button data-view="list" aria-label="List view">
+                    <svg height="22" width="24" fill="none" viewBox="0 0 24 22" xmlns="http://www.w3.org/2000/svg">
+                        <rect height="6" width="6" fill="currentColor"/>
+                        <rect height="6" width="6" fill="currentColor" y="8"/>
+                        <rect height="6" width="6" fill="currentColor" y="16"/>
+                        <rect height="2" width="15" fill="currentColor" x="9" y="10"/>
+                        <rect height="2" width="15" fill="currentColor" x="9" y="18"/>
+                        <rect height="2" width="15" fill="currentColor" x="9" y="2"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="cards" data-view="grid">
+                <!-- ТУТ ИКОНКИ ЛАКОВ И КОМЕНТАРИЕВ ВСТАВЛЕНЫ ТЕГОМ КАРТИНКИ -->
+
+                <article class="card">
+                    <div class="image-wrapper">
+                        <img src="./img/section/3.png" alt="Photo" class="card__image" width="203" height="203" draggable="false">
+                    </div>
+                    <div class="card__content">
+                        <div>
+                            <h3>
+                                Today
+                            </h3>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <img src="./img/section/Like.png" alt="Likes" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <img src="./img/section/Comments.png" alt="Comments" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <time datetime="2016-08-09">
+                                9-08-2016
+                            </time>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <img src="./img/section/Like.png" alt="Likes" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <img src="./img/section/Comments.png" alt="Comments" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p>
+                                Image upload
+                            </p>
+                            <time datetime="2016-08-09">
+                                9-08-2016
+                            </time>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="image-wrapper">
+                        <img src="./img/section/1.png" alt="Photo" class="card__image" width="203" height="203" draggable="false">
+                    </div>
+                    <div class="card__content">
+                        <div>
+                            <h3>
+                                Today
+                            </h3>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <img src="./img/section/Like.png" alt="Likes" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <img src="./img/section/Comments.png" alt="Comments" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <time datetime="2016-08-09">
+                                9-08-2016
+                            </time>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <img src="./img/section/Like.png" alt="Likes" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <img src="./img/section/Comments.png" alt="Comments" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p>
+                                Image upload
+                            </p>
+                            <time datetime="2016-08-09" class="card__smalltext">
+                                9-08-2016
+                            </time>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="image-wrapper">
+                        <img src="./img/section/2.png" alt="Photo" class="card__image" width="203" height="203" draggable="false">
+                    </div>
+                    <div class="card__content">
+                        <div>
+                            <h3>
+                                Today
+                            </h3>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <img src="./img/section/Like.png" alt="Likes" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <img src="./img/section/Comments.png" alt="Comments" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <time datetime="2016-08-09">
+                                9-08-2016
+                            </time>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <img src="./img/section/Like.png" alt="Likes" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <img src="./img/section/Comments.png" alt="Comments" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p>
+                                Image upload
+                            </p>
+                            <time datetime="2016-08-09" class="card__smalltext">
+                                9-08-2016
+                            </time>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="image-wrapper">
+                        <img src="./img/section/3.png" alt="Photo" class="card__image" width="203" height="203" draggable="false">
+                    </div>
+                    <div class="card__content">
+                        <div>
+                            <h3>
+                                Today
+                            </h3>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <img src="./img/section/Like.png" alt="Likes" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <img src="./img/section/Comments.png" alt="Comments" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <time datetime="2016-08-09">
+                                9-08-2016
+                            </time>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <img src="./img/section/Like.png" alt="Likes" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <img src="./img/section/Comments.png" alt="Comments" width="18" height="18" draggable="false">
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p>
+                                Image upload
+                            </p>
+                            <time datetime="2016-08-09" class="card__smalltext">
+                                9-08-2016
+                            </time>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ТУТ ИКОНКИ ЛАКОВ И КОМЕНТАРИЕВ ВСТАВЛЕНЫ КОДОМ SVG -->
+
+                <article class="card">
+                    <div class="image-wrapper">
+                        <img src="./img/section/4.png" alt="Photo" class="card__image" width="203" height="203" draggable="false">
+                    </div>
+                    <div class="card__content">
+                        <div>
+                            <h3>
+                                Today
+                            </h3>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <svg width="18" height="18" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                                       <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <svg width="18" height="18" aria-hidden="true" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M16.5 3C16.5 2.175 15.825 1.5 15 1.5H3C2.175 1.5 1.5 2.175 1.5 3V12C1.5 12.825 2.175 13.5 3 13.5H13.5L16.5 16.5V3Z" fill="currentColor"/>
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <time datetime="2016-08-09">
+                                9-08-2016
+                            </time>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <svg width="18" height="18" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                                       <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <svg width="18" height="18" aria-hidden="true" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M16.5 3C16.5 2.175 15.825 1.5 15 1.5H3C2.175 1.5 1.5 2.175 1.5 3V12C1.5 12.825 2.175 13.5 3 13.5H13.5L16.5 16.5V3Z" fill="currentColor"/>
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p>
+                                Image upload
+                            </p>
+                            <time datetime="2016-08-09" class="card__smalltext">
+                                9-08-2016
+                            </time>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="image-wrapper">
+                        <img src="./img/section/5.png" alt="Photo" class="card__image" width="203" height="203" draggable="false">
+                    </div>
+                    <div class="card__content">
+                        <div>
+                            <h3>
+                                Today
+                            </h3>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <svg width="18" height="18" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                                       <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M16.5 3C16.5 2.175 15.825 1.5 15 1.5H3C2.175 1.5 1.5 2.175 1.5 3V12C1.5 12.825 2.175 13.5 3 13.5H13.5L16.5 16.5V3Z" fill="currentColor"/>
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <time datetime="2016-08-09">
+                                9-08-2016
+                            </time>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <svg width="18" height="18" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                                       <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M16.5 3C16.5 2.175 15.825 1.5 15 1.5H3C2.175 1.5 1.5 2.175 1.5 3V12C1.5 12.825 2.175 13.5 3 13.5H13.5L16.5 16.5V3Z" fill="currentColor"/>
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p>
+                                Image upload
+                            </p>
+                            <time datetime="2016-08-09" class="card__smalltext">
+                                9-08-2016
+                            </time>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="image-wrapper">
+                        <img src="./img/section/6.png" alt="Photo" class="card__image" width="203" height="203" draggable="false">
+                    </div>
+                    <div class="card__content">
+                        <div>
+                            <h3>
+                                Today
+                            </h3>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <svg width="18" height="18" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                                       <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M16.5 3C16.5 2.175 15.825 1.5 15 1.5H3C2.175 1.5 1.5 2.175 1.5 3V12C1.5 12.825 2.175 13.5 3 13.5H13.5L16.5 16.5V3Z" fill="currentColor"/>
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <time datetime="2016-08-09">
+                                9-08-2016
+                            </time>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <svg width="18" height="18" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                                       <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M16.5 3C16.5 2.175 15.825 1.5 15 1.5H3C2.175 1.5 1.5 2.175 1.5 3V12C1.5 12.825 2.175 13.5 3 13.5H13.5L16.5 16.5V3Z" fill="currentColor"/>
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p>
+                                Image upload
+                            </p>
+                            <time datetime="2016-08-09" class="card__smalltext">
+                                9-08-2016
+                            </time>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="image-wrapper">
+                        <img src="./img/section/7.png" alt="Photo" class="card__image" width="203" height="203" draggable="false">
+                    </div>
+                    <div class="card__content">
+                        <div>
+                            <h3>
+                                Today
+                            </h3>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <svg width="18" height="18" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                                       <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M16.5 3C16.5 2.175 15.825 1.5 15 1.5H3C2.175 1.5 1.5 2.175 1.5 3V12C1.5 12.825 2.175 13.5 3 13.5H13.5L16.5 16.5V3Z" fill="currentColor"/>
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <time datetime="2016-08-09">
+                                9-08-2016
+                            </time>
+                            <div class="card__flex card__smalltext">
+                                <div class="card__flex">
+                                    <svg width="18" height="18" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                                       <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                                <div class="card__flex">
+                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M16.5 3C16.5 2.175 15.825 1.5 15 1.5H3C2.175 1.5 1.5 2.175 1.5 3V12C1.5 12.825 2.175 13.5 3 13.5H13.5L16.5 16.5V3Z" fill="currentColor"/>
+                                    </svg>
+                                    <span>
+                                        128
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p>
+                                Image upload
+                            </p>
+                            <time datetime="2016-08-09" class="card__smalltext">
+                                9-08-2016
+                            </time>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <button class="content__button">
+                LOAD MORE
+            </button>
+        </div>
+    </section>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const switcher = document.querySelector('.view-switcher');
+            const cards = document.querySelector('.cards');
+
+            // Datepicker
+            $('.datepicker').datepicker({
+                showOn: 'focus'
+            });
+
+            // Clear date field
+            document.querySelectorAll('.clear-btn').forEach(button => {
+                button.addEventListener('click', () => {
+                    const input = button.parentElement.querySelector('.datepicker');
+                    input.value = '';
+                });
+            });
+
+            // Open datepicker by calendar icon
+            document.querySelectorAll('.calendar-icon').forEach(button => {
+                button.addEventListener('click', () => {
+                    const input = button.parentElement.querySelector('.datepicker');
+                    $(input).datepicker('show');
+                });
+            });
+
+            // Switch grid/list view
+            switcher.addEventListener('click', (event) => {
+                const button = event.target.closest('[data-view]');
+
+                if (!button) return;
+
+                const view = button.dataset.view;
+
+                cards.dataset.view = view;
+
+                switcher.querySelectorAll('[data-view]').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+
+                button.classList.add('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
